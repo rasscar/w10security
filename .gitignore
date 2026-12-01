@@ -1,0 +1,18 @@
+# File konfigurasi rahasia & environment
+.env
+*.env
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# File arsip & log lokal
+*.zip
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
