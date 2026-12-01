@@ -52,7 +52,7 @@
 1. Buka terminal / SQL Shell (`psql`) dan login sebagai superuser `postgres`.
 2. Sesuaikan placeholder `CHANGE_ME_...` di dalam `klinik_sehat.sql` (jika diperlukan), lalu jalankan dari awal:
    ```sql
-   \i 'path/ke/file/klinik_sehat.sql'
+   \i 'D:/sbdtb/w10security/klinik_sehat.sql'
    ```
 
 ### 3. Menjalankan Simulasi SQL Injection (Langkah 8)
